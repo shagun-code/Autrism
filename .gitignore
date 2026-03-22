@@ -47,7 +47,9 @@ wheels/
 !train.csv
 
 # Model files (optional cache)
-*.pkl
+# *.pkl  # Commented out to include model files
+!best_model.pkl
+!encoders.pkl
 *.joblib
 
 # OS
