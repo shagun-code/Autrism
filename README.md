@@ -1,4 +1,8 @@
-# 🧠 Autism Spectrum Disorder (ASD) Prediction System
+# Add remote repository
+git remote add origin https://github.com/yourusername/autism-prediction.git
+
+# Push to remote
+git push -u origin main# 🧠 Autism Spectrum Disorder (ASD) Prediction System
 
 A machine learning-based web application that predicts the likelihood of Autism Spectrum Disorder (ASD) using the AQ-10 screening test combined with demographic and clinical information.
 
